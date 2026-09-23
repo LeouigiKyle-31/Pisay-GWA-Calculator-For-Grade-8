@@ -43,8 +43,11 @@ for subject in subjects:
             if subject_grade > 5.0 or subject_grade < 1.0:
                 raise ValueError("Grade must be between 5.0 and 1.0")
             break
-        except ValueError:
-            print(" An unexpected error has occured, please try again")
+        except ValueError as e:
+            if "between 1.0 and 5.0" in str(e):
+                print(f" Invalid input: {e}")
+            else:
+                print(" Invalid input: Please enter a valid numerical grade.")
             continue
     if subject == "English":
         grade_weight += subject_grade*1.3
