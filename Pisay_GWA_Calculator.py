@@ -40,9 +40,11 @@ for subject in subjects:
         try:
             subject_grade = input(f"{subject}: ")
             subject_grade = round(float(subject_grade),2)
+
             if subject_grade > 5.0 or subject_grade < 1.0:
                 raise ValueError("Grade must be between 5.0 and 1.0")
             break
+        
         except ValueError as e:
             if "between 1.0 and 5.0" in str(e):
                 print(f" Invalid input: {e}")
