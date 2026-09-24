@@ -29,7 +29,7 @@ print("---Pisay GWA Calculator for Grade 8---")
 print("Assuming VALED is 'Complete'")
 
 grade_weight = 0
-subjects = ["Math 2A","Math 2B","Biology","Chemistry","Physics","Filipino","Earth Scicence",
+subjects = ["Math 2A","Math 2B","Biology","Chemistry","Physics","Filipino","Earth Science",
             "Social Science","Computer Science","ADTECH","PEHM","English"]
 
 print(" Enter GWA for the following: ")
@@ -56,7 +56,25 @@ for subject in subjects:
     else:
         grade_weight += subject_grade*1.0
 
-weighted_average = grade_weight + 1.0 * 0.7
+while True:
+    try:
+        valed_status = input("Is valed status 'complete' ? (yes/no): ").lower().strip()
+
+        if valed_status not in ["yes","no"]:
+            raise ValueError("Input must be yes or no")
+        break
+    except ValueError as e:
+        print(f" Invalid input: {e}")
+        continue
+
+valed_grade = 0.0
+
+if valed_status == "yes":
+    valed_grade = 1.0
+else:
+    valed_grade = 5.0
+
+weighted_average = grade_weight + valed_grade * 0.7
 
 gwa = round(weighted_average / 13.0, 2)
 
