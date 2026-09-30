@@ -26,7 +26,7 @@ total_units = 12.0
 # Program start
 
 print("---Pisay GWA Calculator for Grade 8---")
-print("Assuming VALED is 'Complete'")
+
 
 grade_weight = 0
 subjects = ["Math 2A","Math 2B","Biology","Chemistry","Physics","Filipino","Earth Science",
