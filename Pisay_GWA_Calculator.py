@@ -80,7 +80,7 @@ gwa = round(weighted_average / 13.0, 2)
 
 print(f"Tentative GWA: {gwa}")
 print("Note: all the subject GWAs may be transmuted")
-print("Press enter to exit...")
+input("Press enter to exit...")
 
 
 
