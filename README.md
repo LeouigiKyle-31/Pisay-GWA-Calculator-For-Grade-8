@@ -9,13 +9,18 @@ A simple Python command-line program that calculates a tentative General Weighte
 
 This repository contains a lightweight calculator that:
 
-- asks for subject grades
-- computes and displays the tentative GWA
+- asks for subject grades.
+- computes and displays the tentative GWA for the quarter.
 
 ## How to Run
 
 1. Clone the repo on your local machine
-2. Navigate to your project directory and run this:
+   
+```bash
+git clone https://github.com/LeouigiKyle-31/Pisay-GWA-Calculator-For-Grade-8
+```
+
+3. Navigate to the project directory and run this:
 
 ```bash
 python -m Pisay_GWA_Calculator.py
