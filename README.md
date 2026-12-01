@@ -13,11 +13,13 @@ This repository contains a lightweight calculator that:
 - computes and displays the tentative GWA for the quarter.
 
 ## How to Run
+*Note: to be able to run these commands, you will need to install Git and/or Python on your desktop. Otherwise you could click 
+ the `code` button in the homepage then click `Download as ZIP`*
 
 1. Clone the repo on your local machine
    
 ```bash
-git clone https://github.com/LeouigiKyle-31/Pisay-GWA-Calculator-For-Grade-8
+git clone https://github.com/LeouigiKyle-31/Pisay-GWA-Calculator-For-Grade-8.git
 ```
 
 2. Navigate to the project directory and run this:
