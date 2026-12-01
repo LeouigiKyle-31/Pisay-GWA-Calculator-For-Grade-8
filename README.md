@@ -20,7 +20,7 @@ This repository contains a lightweight calculator that:
 git clone https://github.com/LeouigiKyle-31/Pisay-GWA-Calculator-For-Grade-8
 ```
 
-3. Navigate to the project directory and run this:
+2. Navigate to the project directory and run this:
 
 ```bash
 python -m Pisay_GWA_Calculator.py
