@@ -21,6 +21,7 @@ pehm = 1.0
 socsci = 1.0
 
 total_units = 12.0
+Taken from the PSHS Grade 8 Curriculum (2026-2027)
 '''
 
 # Program start
@@ -43,11 +44,16 @@ for subject in subjects:
 
             if subject_grade > 5.0 or subject_grade < 1.0:
                 raise ValueError("Grade must be between 5.0 and 1.0")
+            elif subject_grade not in [ 1.00,1.25,1.50,2.00,2.25,2.50,3.00,4.00,5.00 ]: 
+                raise ValueError("Grade must be in one of the following values: \n1.00,1.25,1.50,2.00,2.25.2.50,3.00,4.00,5.00")
             break
         
         except ValueError as e:
             if "between 1.0 and 5.0" in str(e):
                 print(f" Invalid input: {e}")
+            elif "must be in one of the following values" in str(e):
+                print(f" Invalid input: {e}")
+                
             else:
                 print(" Invalid input: Please enter a valid numerical grade.")
             continue
